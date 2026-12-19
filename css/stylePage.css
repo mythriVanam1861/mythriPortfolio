@@ -1,0 +1,99 @@
+body{
+    margin:0%;
+    background-color: #d3e8f8;
+  }
+
+@font-face {
+  font-family: MessyHandwritten;
+  src: url(../fonts/MessyHandwritten-Regular.ttf);
+}
+@font-face {
+  font-family: Futura;
+  src: url(../fonts/FuturaHandwritten.ttf);
+}
+
+#mainContent{
+  position: relative;
+}
+
+
+#header{
+    height: 10%;
+    margin: 2%;
+    font-size: 25px;
+    text-align: center;
+    font-family: MessyHandwritten,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #7D8219;
+    /* border: 2px solid azure; */
+
+    
+}
+#headerFlower{
+    height:7%;
+    width: 15%;
+    margin-left: 42%;
+    
+}
+
+
+#about{
+    margin: 2%;
+    text-align: center;
+    font-family: Futura;
+    color: #4f5d07;
+    /* border: 2px solid azure; */
+
+}
+
+#portfolio{
+    margin: 2%;
+    width: 98%;
+    /* border: 2px solid azure; */
+
+     
+}
+
+.imageDiv{
+     margin: 1%;
+     width: 46%;
+    /* border: 2px solid azure; */
+
+}
+
+.imageDiv:hover{
+  width: 47%;
+  transition: width 1s;
+
+}
+
+#social{
+    height: 20%;
+    text-align: center;
+  }
+
+#contact{
+    margin-top: 5%;
+    margin-bottom: 1%;
+    font-size: 40px;
+    text-align: center;
+    font-family: MessyHandwritten,'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #feffe3;
+
+}
+
+#social .fa:hover{
+    background-color:#648219;
+    color:rgb(255, 255, 255);
+  }
+  #social .fa{
+    padding: 10px;
+    font-size: 20px;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    text-decoration: none;
+    color:black;
+    border-radius: 12px;
+    background-color: rgba(251, 255, 210, 0.82);
+    margin-bottom: 10px;
+  }
