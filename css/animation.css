@@ -1,0 +1,71 @@
+
+#animationDiv{
+    position: fixed;
+
+}
+
+#animationDiv div{
+     position: fixed;
+     width:100%;
+     height:100%;
+     /* border: 2px solid azure; */
+
+}
+
+
+.imageAnime{
+     margin: 1%;
+     width: 80px;
+     height: 80px;
+}
+
+#sun {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top:1px;
+  right:50px;
+
+  animation: rotateSun 20s linear infinite;
+}
+
+@keyframes rotateSun {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.flowers {
+  width: 70px;
+  height: 50px;
+  animation: fall 60s infinite;
+  /* border: 2px solid azure; */
+
+}
+
+.leaves {
+  width: 50px;
+  height: 40px;
+  
+  /* border: 2px solid azure; */
+
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(500px);
+  }
+}
+
+#grass{
+  margin-top:22%;
+  height: 50%;
+  width: 100%;
+}
+
