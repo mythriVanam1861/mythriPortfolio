@@ -30,7 +30,7 @@ body{
 }
 
 #Mythrivanam{
-    height:7%;
+    height: 45px;
     margin: 1%;
 }
 
@@ -40,7 +40,6 @@ body{
     font-size: 15px;
     font-family: Futura;
     color: #4f5d07;
-    border: 2px solid azure; 
     /* border: 2px solid azure; */
 
 }
