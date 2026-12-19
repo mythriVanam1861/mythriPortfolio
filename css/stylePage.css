@@ -1,10 +1,10 @@
 body{
     margin:0%;
     background-color: #d3e8f8;
-    background-image: url("../images/IMG_0694.PNG");
+    background-image: url("./images/IMG_0694.PNG");
     background-repeat: no-repeat;
     background-position: bottom;
-    background-size: 100% 300px ;
+    background-size: 100% 10% ;
   }
 
 @font-face {
